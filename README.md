@@ -1,3 +1,4 @@
+## REVISIONING
 # RBXTuxedo API
 
 What is RbxTuxedo? It's a free robux (cringe lmao) website where in order to get free robux, you do relatively
@@ -10,6 +11,5 @@ whoever has paid for this script has been scammed and if you are one of the unlu
 please write to us in discord or our email (inprogress)
 
 Contact: kyukyaku (discord)
-Contact: (blank) (email)
 
 Everyone is free to chip in to make improvements to this script in issues or pull requests, Ty have a nice day!
